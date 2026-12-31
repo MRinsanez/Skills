@@ -1,0 +1,15 @@
+{
+  "name": "mrinsanez-skills",
+  "description": "Marketplace for the original MengTo Skills collection, preserving all source files.",
+  "owner": {
+    "name": "MRinsanez",
+    "url": "https://github.com/MRinsanez"
+  },
+  "plugins": [
+    {
+      "name": "mengto-skills",
+      "source": "./",
+      "description": "310 original skills for 3D, UI, web design, game development, illustration, media, video editing, and more."
+    }
+  ]
+}
